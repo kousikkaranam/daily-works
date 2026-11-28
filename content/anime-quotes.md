@@ -3970,3 +3970,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-11-28 (13:47)
 > "I’d prefer not to do this. I’ve seen you in action and you have talent and potential. Is your pride really worth throwing all of that away?"
 > — Genthru (Hunter x Hunter)
+
+## 2026-11-28 (22:08)
+> "Why do people lie? It isn't only because they struggle against each other, it's also because there is something that they're seeking."
+> — Lelouch Lamperouge (Code Geass: Lelouch of the Rebellion)

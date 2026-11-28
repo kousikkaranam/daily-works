@@ -2654,3 +2654,6 @@ Tomcat with https not working
 
 ## 2026-11-28 (13:47)
 I have a problema with this code for a bot of whatsApp [closed]
+
+## 2026-11-28 (22:08)
+sslcontextbuilder and SSLContexts deprecated

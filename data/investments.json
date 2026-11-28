@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-11-18",
-    "time": "08:21",
-    "top_indian": [
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 14.72,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 12.06,
-        "currency": "INR"
-      },
-      {
-        "name": "EASY TRIP PLANNERS LTD",
-        "symbol": "EASEMYTRIP.NS",
-        "price": 6.59,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 155.46,
-        "currency": "USD"
-      },
-      {
-        "name": "SELLAS Life Sciences Group, Inc",
-        "symbol": "SLS",
-        "price": 19.15,
-        "currency": "USD"
-      },
-      {
-        "name": "Grab Holdings Limited",
-        "symbol": "GRAB",
-        "price": 3.18,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 64542,
-    "ethereum_usd": 1807.2,
-    "gold_inr_10g": 113174.67
-  },
-  {
-    "date": "2026-11-18",
     "time": "10:11",
     "top_indian": [
       {
@@ -1407,6 +1360,53 @@
     ],
     "bitcoin_usd": 59018,
     "ethereum_usd": 1639.09,
+    "gold_inr_10g": 109107.60
+  },
+  {
+    "date": "2026-11-28",
+    "time": "22:08",
+    "top_indian": [
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 14.16,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.55,
+        "currency": "INR"
+      },
+      {
+        "name": "MAHANADI COALFIELDS LTD",
+        "symbol": "MAHACOAL.NS",
+        "price": 132.77,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 150.49,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 91.88,
+        "currency": "USD"
+      },
+      {
+        "name": "Banco Bradesco Sa",
+        "symbol": "BBD",
+        "price": 2.8,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 59307,
+    "ethereum_usd": 1643.62,
     "gold_inr_10g": 109107.60
   }
 ]
