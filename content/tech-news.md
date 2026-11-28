@@ -3217,3 +3217,6 @@
 
 ## 2026-11-28 (13:47)
 - [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+
+## 2026-11-28 (22:08)
+- [Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
