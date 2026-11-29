@@ -3974,3 +3974,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-11-28 (22:08)
 > "Why do people lie? It isn't only because they struggle against each other, it's also because there is something that they're seeking."
 > — Lelouch Lamperouge (Code Geass: Lelouch of the Rebellion)
+
+## 2026-11-29 (17:10)
+> "Never once did I say it.  But just as he knew my feelings and couldn't return them. She will probably realize his and probably his heart wouldn't have a chance either? When I think about things like that, my tears won't stop."
+> — Ayumi Yamada (Honey and Clover)
