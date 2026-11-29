@@ -2657,3 +2657,6 @@ I have a problema with this code for a bot of whatsApp [closed]
 
 ## 2026-11-28 (22:08)
 sslcontextbuilder and SSLContexts deprecated
+
+## 2026-11-29 (17:10)
+How to use to_char function in JPA to get records from a timestamp

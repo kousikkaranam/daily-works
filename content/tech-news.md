@@ -3220,3 +3220,6 @@
 
 ## 2026-11-28 (22:08)
 - [Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
+
+## 2026-11-29 (17:10)
+- [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
