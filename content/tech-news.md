@@ -3229,3 +3229,6 @@
 
 ## 2026-11-30 (11:38)
 - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
+
+## 2026-11-30 (21:40)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
