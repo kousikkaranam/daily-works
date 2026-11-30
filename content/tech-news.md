@@ -3223,3 +3223,6 @@
 
 ## 2026-11-29 (17:10)
 - [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
+
+## 2026-11-30 (09:38)
+- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)

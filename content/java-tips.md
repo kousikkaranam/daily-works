@@ -2660,3 +2660,6 @@ sslcontextbuilder and SSLContexts deprecated
 
 ## 2026-11-29 (17:10)
 How to use to_char function in JPA to get records from a timestamp
+
+## 2026-11-30 (09:38)
+Java Swing: Add tabs into JPanels

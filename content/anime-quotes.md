@@ -3978,3 +3978,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-11-29 (17:10)
 > "Never once did I say it.  But just as he knew my feelings and couldn't return them. She will probably realize his and probably his heart wouldn't have a chance either? When I think about things like that, my tears won't stop."
 > — Ayumi Yamada (Honey and Clover)
+
+## 2026-11-30 (09:38)
+> "There is no such thing as "truth" or "lies" in this world; there never has been. There are only plain, hard facts. And yet, all beings who exist in this world acknowledge only those "facts" that are convenient to them, and take them to be the "truth". They do so because they know no other way of living. However, for those powerless beings who comprise the majority of this world's population, inconvenient facts that affirm their very existence, are their only truth."
+> — Aizen Sousuke (Bleach)
