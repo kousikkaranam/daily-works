@@ -3226,3 +3226,6 @@
 
 ## 2026-11-30 (09:38)
 - [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+
+## 2026-11-30 (11:38)
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)

@@ -2663,3 +2663,6 @@ How to use to_char function in JPA to get records from a timestamp
 
 ## 2026-11-30 (09:38)
 Java Swing: Add tabs into JPanels
+
+## 2026-11-30 (11:38)
+Unable to run haarcascade_frontalface_default.xml in docker
