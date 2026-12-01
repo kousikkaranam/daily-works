@@ -3238,3 +3238,6 @@
 
 ## 2026-12-01 (17:10)
 - [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
+
+## 2026-12-01 (19:20)
+- [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
