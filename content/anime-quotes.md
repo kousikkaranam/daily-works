@@ -3990,3 +3990,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-11-30 (21:40)
 > "We finally became friends. I've said everything I wanted to say. Now we know everything about each other. Though, from the moment we become friends, we'll never speak to each other again."
 > — Touma Kazusa (White Album 2)
+
+## 2026-12-01 (05:47)
+> "This is my darkness. Nothing anyone says can console me."
+> — Mato Kuroi (Black Rock Shooter)
