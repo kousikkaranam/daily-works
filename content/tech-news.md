@@ -3235,3 +3235,6 @@
 
 ## 2026-12-01 (05:47)
 - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+
+## 2026-12-01 (17:10)
+- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
