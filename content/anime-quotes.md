@@ -3994,3 +3994,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-01 (05:47)
 > "This is my darkness. Nothing anyone says can console me."
 > — Mato Kuroi (Black Rock Shooter)
+
+## 2026-12-01 (17:10)
+> "If they're not given a problem, if they're unable to find a reason, some people can't bring themselves to act. Maybe I got something wrong somewhere. Only that bit of doubt stayed with me."
+> — Hachiman Hikigaya (My Teen Romantic Comedy SNAFU TOO!)
