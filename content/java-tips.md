@@ -2666,3 +2666,6 @@ Java Swing: Add tabs into JPanels
 
 ## 2026-11-30 (11:38)
 Unable to run haarcascade_frontalface_default.xml in docker
+
+## 2026-12-01 (05:47)
+apollo-client-maven-plugin: How to flatten fragments in generated models

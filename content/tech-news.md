@@ -3232,3 +3232,6 @@
 
 ## 2026-11-30 (21:40)
 - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+
+## 2026-12-01 (05:47)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
