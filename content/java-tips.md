@@ -2672,3 +2672,6 @@ apollo-client-maven-plugin: How to flatten fragments in generated models
 
 ## 2026-12-01 (19:20)
 ElasticSearch error &quot;&quot;Message&quot;:&quot;Request size exceeded 10485760 bytes&quot;
+
+## 2026-12-02 (13:05)
+Axis web service client error
