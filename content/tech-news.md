@@ -3241,3 +3241,6 @@
 
 ## 2026-12-01 (19:20)
 - [Claude's 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+
+## 2026-12-02 (13:05)
+- [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking)
