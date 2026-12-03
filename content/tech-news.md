@@ -3244,3 +3244,6 @@
 
 ## 2026-12-02 (13:05)
 - [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking)
+
+## 2026-12-03 (17:17)
+- [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
