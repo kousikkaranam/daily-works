@@ -2675,3 +2675,6 @@ ElasticSearch error &quot;&quot;Message&quot;:&quot;Request size exceeded 104857
 
 ## 2026-12-02 (13:05)
 Axis web service client error
+
+## 2026-12-03 (17:17)
+How to do ConcurrentHashMap.computeIfAbsent without assigning the entry to hashmap?
