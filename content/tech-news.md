@@ -3247,3 +3247,6 @@
 
 ## 2026-12-03 (17:17)
 - [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
+
+## 2026-12-04 (03:12)
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
