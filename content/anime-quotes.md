@@ -4010,3 +4010,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-04 (03:12)
 > "The balance between hope and despair keeps itself to zero. When was it you told me that? I understand what you mean now, I did save quite a few people, but in exchange hatred and jealousy filled my heart, I even hurt my best friend. Someone has to be cursed to balance out a wish for someone else's happiness."
 > — Sayaka Miki (Puella Magi Madoka Magica)
+
+## 2026-12-04 (22:30)
+> "When I become Fuhrer President, all female personnel in the military ... will have to wear mini-skirts."
+> — Roy Mustang (Fullmetal Alchemist)
