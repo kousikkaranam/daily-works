@@ -3250,3 +3250,6 @@
 
 ## 2026-12-04 (03:12)
 - [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+
+## 2026-12-04 (22:30)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)

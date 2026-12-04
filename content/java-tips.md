@@ -2681,3 +2681,6 @@ How to do ConcurrentHashMap.computeIfAbsent without assigning the entry to hashm
 
 ## 2026-12-04 (03:12)
 How to send file using javascript
+
+## 2026-12-04 (22:30)
+Apache Commons CLI 1.3.1: How to ignore unknown Arguments? [duplicate]
