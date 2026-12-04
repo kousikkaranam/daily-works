@@ -4006,3 +4006,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-03 (17:17)
 > "*аfter a customer tells Tamaki she's afraid that her father will yell at her if she drinks this* What if I let you drink it from my mouth?"
 > — Suoh Tamaki (Ouran High School Host Club)
+
+## 2026-12-04 (03:12)
+> "The balance between hope and despair keeps itself to zero. When was it you told me that? I understand what you mean now, I did save quite a few people, but in exchange hatred and jealousy filled my heart, I even hurt my best friend. Someone has to be cursed to balance out a wish for someone else's happiness."
+> — Sayaka Miki (Puella Magi Madoka Magica)

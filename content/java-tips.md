@@ -2678,3 +2678,6 @@ Axis web service client error
 
 ## 2026-12-03 (17:17)
 How to do ConcurrentHashMap.computeIfAbsent without assigning the entry to hashmap?
+
+## 2026-12-04 (03:12)
+How to send file using javascript
