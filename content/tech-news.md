@@ -3259,3 +3259,6 @@
 
 ## 2026-12-05 (10:44)
 - [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
+
+## 2026-12-05 (13:57)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
