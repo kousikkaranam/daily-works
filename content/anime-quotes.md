@@ -4022,3 +4022,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-05 (10:44)
 > "I'm the only one who can bear the full brunt of your hate! It's my job, no one else's! I'll bear the burden of your hatred... and we'll die together!"
 > — Naruto Uzumaki (Naruto)
+
+## 2026-12-05 (17:30)
+> "Do I have to kill you to stop you from being foolish?"
+> — Hiei (Yu Yu Hakusho)
