@@ -3262,3 +3262,6 @@
 
 ## 2026-12-05 (13:57)
 - [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+
+## 2026-12-05 (17:30)
+- [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
