@@ -3256,3 +3256,6 @@
 
 ## 2026-12-05 (08:53)
 - [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+
+## 2026-12-05 (10:44)
+- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)

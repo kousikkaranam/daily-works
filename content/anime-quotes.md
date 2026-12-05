@@ -4018,3 +4018,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-05 (08:53)
 > "It's true that you're lacking in ability. That's because you don't work at it. However, you have a natural potential. That's why I chose you."
 > — Koichiro Oota (Gunbuster)
+
+## 2026-12-05 (10:44)
+> "I'm the only one who can bear the full brunt of your hate! It's my job, no one else's! I'll bear the burden of your hatred... and we'll die together!"
+> — Naruto Uzumaki (Naruto)
