@@ -3265,3 +3265,6 @@
 
 ## 2026-12-05 (17:30)
 - [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
+
+## 2026-12-05 (22:18)
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)

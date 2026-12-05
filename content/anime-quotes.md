@@ -4026,3 +4026,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-05 (17:30)
 > "Do I have to kill you to stop you from being foolish?"
 > — Hiei (Yu Yu Hakusho)
+
+## 2026-12-05 (22:18)
+> "The mistakes people make are eventually labeled as experience. But with a true mistake, there will be no experience to be gained. Because the mistake you made taking me as your opponent will leave you with no future."
+> — Hades (Fairy Tail)

@@ -2693,3 +2693,6 @@ c-namespace and type conversion
 
 ## 2026-12-05 (17:30)
 Cannot get Jedis connection, Could not get a resource from the pool
+
+## 2026-12-05 (22:18)
+org.springframework.ws.soap.client.SoapFaultClientException: 400200
