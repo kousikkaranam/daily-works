@@ -3253,3 +3253,6 @@
 
 ## 2026-12-04 (22:30)
 - [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+
+## 2026-12-05 (08:53)
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)

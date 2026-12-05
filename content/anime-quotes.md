@@ -4014,3 +4014,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-04 (22:30)
 > "When I become Fuhrer President, all female personnel in the military ... will have to wear mini-skirts."
 > — Roy Mustang (Fullmetal Alchemist)
+
+## 2026-12-05 (08:53)
+> "It's true that you're lacking in ability. That's because you don't work at it. However, you have a natural potential. That's why I chose you."
+> — Koichiro Oota (Gunbuster)
