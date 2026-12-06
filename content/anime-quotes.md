@@ -4038,3 +4038,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-06 (10:24)
 > "Be thankful for the blood… You are not allowed to spill even a single drop on the ground… for if you do… your torso and head shall have a sorrowful parting."
 > — Kokushibo (Demon Slayer: Kimetsu no Yaiba)
+
+## 2026-12-06 (17:27)
+> "We are taught never to shed tears. For to shed tears means that the body has been defeated by emotion. And to us, this simple act of crying proves, without question, that the existence of emotion is nothing but a burden."
+> — Rukia Kuchiki (Bleach)

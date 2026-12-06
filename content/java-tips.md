@@ -2699,3 +2699,6 @@ org.springframework.ws.soap.client.SoapFaultClientException: 400200
 
 ## 2026-12-06 (10:24)
 Clarification on JWT Secret Key Rotation [closed]
+
+## 2026-12-06 (17:27)
+Should I use Java Swing in 2026?
