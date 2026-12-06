@@ -2702,3 +2702,6 @@ Clarification on JWT Secret Key Rotation [closed]
 
 ## 2026-12-06 (17:27)
 Should I use Java Swing in 2026?
+
+## 2026-12-06 (22:22)
+Both Java 8 and 17 installed, does java -version always output 17?
