@@ -2696,3 +2696,6 @@ Cannot get Jedis connection, Could not get a resource from the pool
 
 ## 2026-12-05 (22:18)
 org.springframework.ws.soap.client.SoapFaultClientException: 400200
+
+## 2026-12-06 (10:24)
+Clarification on JWT Secret Key Rotation [closed]
