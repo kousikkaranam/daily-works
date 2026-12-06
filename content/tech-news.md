@@ -3274,3 +3274,6 @@
 
 ## 2026-12-06 (10:24)
 - [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+
+## 2026-12-06 (17:27)
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
