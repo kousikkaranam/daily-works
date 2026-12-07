@@ -3280,3 +3280,6 @@
 
 ## 2026-12-06 (22:22)
 - [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+
+## 2026-12-07 (09:37)
+- [Chess Openings](https://chess-visualization.joshuadam.com/)
