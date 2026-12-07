@@ -2711,3 +2711,6 @@ Using a different JVM for MATLAB on Windows
 
 ## 2026-12-07 (11:35)
 guacamole plugin, can&#x27;t edit connections
+
+## 2026-12-07 (22:08)
+Can&#x27;t find the mistake

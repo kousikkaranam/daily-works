@@ -3286,3 +3286,6 @@
 
 ## 2026-12-07 (11:35)
 - [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
+
+## 2026-12-07 (22:08)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
