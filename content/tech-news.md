@@ -3283,3 +3283,6 @@
 
 ## 2026-12-07 (09:37)
 - [Chess Openings](https://chess-visualization.joshuadam.com/)
+
+## 2026-12-07 (11:35)
+- [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)

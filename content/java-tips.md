@@ -2708,3 +2708,6 @@ Both Java 8 and 17 installed, does java -version always output 17?
 
 ## 2026-12-07 (09:37)
 Using a different JVM for MATLAB on Windows
+
+## 2026-12-07 (11:35)
+guacamole plugin, can&#x27;t edit connections
