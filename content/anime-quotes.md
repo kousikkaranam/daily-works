@@ -4050,3 +4050,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-07 (11:35)
 > "I'd had fifteen years to think about him. And I realized that it wasn't a matter of the life or death of flesh. What's important to a warrior is the soul...And where it lies."
 > — Thorkell (Vinland Saga)
+
+## 2026-12-07 (22:08)
+> "There’s no meaning if you win alone!"
+> — Tetsuya Kuroko (Kuroko's Basketball - duplicate)
