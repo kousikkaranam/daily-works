@@ -4046,3 +4046,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-07 (09:37)
 > "Being able to realize your own fault is a virtue."
 > — Akasaka Ryuunosuke (The Pet Girl of Sakurasou)
+
+## 2026-12-07 (11:35)
+> "I'd had fifteen years to think about him. And I realized that it wasn't a matter of the life or death of flesh. What's important to a warrior is the soul...And where it lies."
+> — Thorkell (Vinland Saga)
