@@ -2717,3 +2717,6 @@ Can&#x27;t find the mistake
 
 ## 2026-12-08 (04:23)
 java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+
+## 2026-12-08 (11:45)
+How to avoid java.lang.NoClassDefFoundError
