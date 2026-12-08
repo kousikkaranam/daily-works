@@ -3289,3 +3289,6 @@
 
 ## 2026-12-07 (22:08)
 - [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+
+## 2026-12-08 (04:23)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
