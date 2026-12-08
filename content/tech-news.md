@@ -3292,3 +3292,6 @@
 
 ## 2026-12-08 (04:23)
 - [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+
+## 2026-12-08 (11:45)
+- [Ask HN: Is AI "Skill" Irrelevant?]()
