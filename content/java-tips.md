@@ -2714,3 +2714,6 @@ guacamole plugin, can&#x27;t edit connections
 
 ## 2026-12-07 (22:08)
 Can&#x27;t find the mistake
+
+## 2026-12-08 (04:23)
+java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
