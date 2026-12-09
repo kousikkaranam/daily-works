@@ -4066,3 +4066,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-09 (12:29)
 > "Do not lose to the obstacles that you will meet in the future. I have my own set of goals but do not pursue them because of my laziness."
 > — Okazaki Tomoya (Clannad)
+
+## 2026-12-09 (14:54)
+> "The first one to move wins. Stay on the defensive and you'll lose your chance."
+> — Nobutaka Oda (BTOOOM!)
