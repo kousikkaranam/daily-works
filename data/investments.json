@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-11-28",
-    "time": "13:47",
-    "top_indian": [
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 14.17,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.55,
-        "currency": "INR"
-      },
-      {
-        "name": null,
-        "symbol": "MAHACOAL.NS",
-        "price": 132.5,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 150.49,
-        "currency": "USD"
-      },
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 91.88,
-        "currency": "USD"
-      },
-      {
-        "name": "Banco Bradesco Sa",
-        "symbol": "BBD",
-        "price": 2.8,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 59018,
-    "ethereum_usd": 1639.09,
-    "gold_inr_10g": 109107.60
-  },
-  {
-    "date": "2026-11-28",
     "time": "22:08",
     "top_indian": [
       {
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 48811,
     "ethereum_usd": 1449.1,
     "gold_inr_10g": 112320.44
+  },
+  {
+    "date": "2026-12-09",
+    "time": "14:54",
+    "top_indian": [
+      {
+        "name": "OLA ELECTRIC MOBILITY LTD",
+        "symbol": "OLAELEC.NS",
+        "price": 33.97,
+        "currency": "INR"
+      },
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 15.49,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.82,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "The AES Corporation",
+        "symbol": "AES",
+        "price": 15.04,
+        "currency": "USD"
+      },
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 132.54,
+        "currency": "USD"
+      },
+      {
+        "name": "Nu Holdings Ltd.",
+        "symbol": "NU",
+        "price": 12.905,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 50557,
+    "ethereum_usd": 1520.08,
+    "gold_inr_10g": 113074.57
   }
 ]
