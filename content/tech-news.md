@@ -3295,3 +3295,6 @@
 
 ## 2026-12-08 (11:45)
 - [Ask HN: Is AI "Skill" Irrelevant?]()
+
+## 2026-12-09 (12:29)
+- [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)

@@ -2720,3 +2720,6 @@ java.lang.IllegalArgumentException: Keys to send should be a not null CharSequen
 
 ## 2026-12-08 (11:45)
 How to avoid java.lang.NoClassDefFoundError
+
+## 2026-12-09 (12:29)
+React Native, &#x27;is not usable as a native method argument&#x27;
