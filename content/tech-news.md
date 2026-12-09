@@ -3301,3 +3301,6 @@
 
 ## 2026-12-09 (14:54)
 - [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
+
+## 2026-12-09 (23:42)
+- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
