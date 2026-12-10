@@ -3304,3 +3304,6 @@
 
 ## 2026-12-09 (23:42)
 - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+
+## 2026-12-10 (05:42)
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
