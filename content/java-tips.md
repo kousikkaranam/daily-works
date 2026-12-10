@@ -2729,3 +2729,6 @@ JDBC driver connection problems (sun.jdbc.odbc.JdbcOdbcDriver)
 
 ## 2026-12-09 (23:42)
 How do I change a font color and boldness in Axyra-sheet without overriding the rest of the original style [closed]
+
+## 2026-12-10 (05:42)
+Running Cucumber feature files on VS code

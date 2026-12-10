@@ -4074,3 +4074,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-09 (23:42)
 > "I hate humans. I find the thought that I'm from the same species to be depressing."
 > — Koko Hekmatyar (Jormungand)
+
+## 2026-12-10 (05:42)
+> "I don’t care now. I wanted to look like a human because I wanted friends. Now I want to be a monster who’s helpful to Luffy!"
+> — Chopper (One Piece)
