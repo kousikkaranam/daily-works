@@ -4078,3 +4078,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-10 (05:42)
 > "I don’t care now. I wanted to look like a human because I wanted friends. Now I want to be a monster who’s helpful to Luffy!"
 > — Chopper (One Piece)
+
+## 2026-12-10 (16:53)
+> "It seems I have overestimated you quite a bit. Your evolution did not even satisfy my expectations. This is the end."
+> — Ulquiorra Schiffer (Bleach)

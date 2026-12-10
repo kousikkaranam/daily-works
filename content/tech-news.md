@@ -3307,3 +3307,6 @@
 
 ## 2026-12-10 (05:42)
 - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+
+## 2026-12-10 (16:53)
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)

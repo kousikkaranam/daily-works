@@ -2732,3 +2732,6 @@ How do I change a font color and boldness in Axyra-sheet without overriding the 
 
 ## 2026-12-10 (05:42)
 Running Cucumber feature files on VS code
+
+## 2026-12-10 (16:53)
+Troubleshooting the &quot;PureJavaHidApi&quot; library&#x27;s openDevice function
