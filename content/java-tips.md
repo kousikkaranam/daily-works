@@ -2735,3 +2735,6 @@ Running Cucumber feature files on VS code
 
 ## 2026-12-10 (16:53)
 Troubleshooting the &quot;PureJavaHidApi&quot; library&#x27;s openDevice function
+
+## 2026-12-11 (02:00)
+Unable to update Maven configuration Could not calculate build plan: Plugin org.apache.maven.plugins:maven-resources-plugin:2.5
