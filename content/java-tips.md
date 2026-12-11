@@ -2738,3 +2738,6 @@ Troubleshooting the &quot;PureJavaHidApi&quot; library&#x27;s openDevice functio
 
 ## 2026-12-11 (02:00)
 Unable to update Maven configuration Could not calculate build plan: Plugin org.apache.maven.plugins:maven-resources-plugin:2.5
+
+## 2026-12-11 (16:12)
+Checkstyle does not detect empty javadoc comment

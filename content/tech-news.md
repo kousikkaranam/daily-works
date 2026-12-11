@@ -3313,3 +3313,6 @@
 
 ## 2026-12-11 (02:00)
 - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
+
+## 2026-12-11 (16:12)
+- [Radius](https://earendil.com/posts/radius/)
