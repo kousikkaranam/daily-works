@@ -3310,3 +3310,6 @@
 
 ## 2026-12-10 (16:53)
 - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+
+## 2026-12-11 (02:00)
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
