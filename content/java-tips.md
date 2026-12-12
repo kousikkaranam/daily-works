@@ -2747,3 +2747,6 @@ Caused by: org.gradle.internal.metaobject.AbstractDynamicObject$CustomMessageMis
 
 ## 2026-12-12 (01:55)
 How to sort ip address in ascending order
+
+## 2026-12-12 (01:55)
+How do I get cloudwatch agent to send jmx metrics to cloud watch in ECS
