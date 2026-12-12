@@ -4090,3 +4090,19 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-11 (16:12)
 > "MAKA CHOP!"
 > — Maka Albarn (Soul Eater)
+
+## 2026-12-12 (01:55)
+> "I already told you once—you gotta keep your emotions out of this. If you value your life, never trust anyone."
+> — Franky Franklin (Spy x Family)
+
+## 2026-12-12 (01:55)
+> "Even with no magical powers… I’ll become the magic emperor."
+> — Asta (Black Clover)
+
+## 2026-12-12 (01:55)
+> "Before meeting you, I didn't know what it was like to feel lonely. I never even considered myself to be alone. That's because when you feel lonely, it means that there is someone for you to miss."
+> — Nanami Takahashi (We Were There)
+
+## 2026-12-12 (01:55)
+> "To live is to struggle. To struggle is to grow. And to grow is to become something more than you were yesterday."
+> — Hakuro (That Time I Got Reincarnated as a Slime)

@@ -3316,3 +3316,18 @@
 
 ## 2026-12-11 (16:12)
 - [Radius](https://earendil.com/posts/radius/)
+
+## 2026-12-12 (01:55)
+- [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
+
+## 2026-12-12 (01:55)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+
+## 2026-12-12 (01:55)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+
+## 2026-12-12 (01:55)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+
+## 2026-12-12 (01:55)
+- [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
