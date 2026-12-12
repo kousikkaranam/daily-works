@@ -2741,3 +2741,6 @@ Unable to update Maven configuration Could not calculate build plan: Plugin org.
 
 ## 2026-12-11 (16:12)
 Checkstyle does not detect empty javadoc comment
+
+## 2026-12-12 (01:55)
+Caused by: org.gradle.internal.metaobject.AbstractDynamicObject$CustomMessageMissingMethodException: Could not find method compileSdk()

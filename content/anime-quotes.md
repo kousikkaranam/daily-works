@@ -4090,3 +4090,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-11 (16:12)
 > "MAKA CHOP!"
 > — Maka Albarn (Soul Eater)
+
+## 2026-12-12 (01:55)
+> "I already told you once—you gotta keep your emotions out of this. If you value your life, never trust anyone."
+> — Franky Franklin (Spy x Family)

@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-12-01",
-    "time": "05:47",
-    "top_indian": [
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.84,
-        "currency": "INR"
-      },
-      {
-        "name": null,
-        "symbol": "ITCHOTELS-BL.NS",
-        "price": 181.0,
-        "currency": "INR"
-      },
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 14.22,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 106.45,
-        "currency": "USD"
-      },
-      {
-        "name": "Transocean Ltd (Switzerland)",
-        "symbol": "RIG",
-        "price": 5.08,
-        "currency": "USD"
-      },
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 152.55,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 60570,
-    "ethereum_usd": 1700.52,
-    "gold_inr_10g": 108654.34
-  },
-  {
-    "date": "2026-12-01",
     "time": "17:10",
     "top_indian": [
       {
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 46700,
     "ethereum_usd": 1440.65,
     "gold_inr_10g": 110228.27
+  },
+  {
+    "date": "2026-12-12",
+    "time": "01:55",
+    "top_indian": [
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 13.86,
+        "currency": "INR"
+      },
+      {
+        "name": "SWIGGY LIMITED",
+        "symbol": "SWIGGY.NS",
+        "price": 217.23,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.73,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 127.53,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 121.64,
+        "currency": "USD"
+      },
+      {
+        "name": "Huntington Bancshares Incorpora",
+        "symbol": "HBAN",
+        "price": 12.64,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 47389,
+    "ethereum_usd": 1456.01,
+    "gold_inr_10g": 111058.96
   }
 ]

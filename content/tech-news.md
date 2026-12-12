@@ -3316,3 +3316,6 @@
 
 ## 2026-12-11 (16:12)
 - [Radius](https://earendil.com/posts/radius/)
+
+## 2026-12-12 (01:55)
+- [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
