@@ -3331,3 +3331,6 @@
 
 ## 2026-12-12 (01:55)
 - [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
+
+## 2026-12-12 (16:55)
+- [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
