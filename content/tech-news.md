@@ -3325,3 +3325,6 @@
 
 ## 2026-12-12 (01:55)
 - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+
+## 2026-12-12 (01:55)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
