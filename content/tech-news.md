@@ -3328,3 +3328,6 @@
 
 ## 2026-12-12 (01:55)
 - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+
+## 2026-12-12 (01:55)
+- [France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)
