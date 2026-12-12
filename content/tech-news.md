@@ -3319,3 +3319,6 @@
 
 ## 2026-12-12 (01:55)
 - [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
+
+## 2026-12-12 (01:55)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
