@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-12-04",
-    "time": "03:12",
-    "top_indian": [
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.9,
-        "currency": "INR"
-      },
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 14.1,
-        "currency": "INR"
-      },
-      {
-        "name": null,
-        "symbol": "ITCHOTELS-BL.NS",
-        "price": 181.0,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "Rocket Companies, Inc.",
-        "symbol": "RKT",
-        "price": 14.9,
-        "currency": "USD"
-      },
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 150.57,
-        "currency": "USD"
-      },
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 121.04,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 52147,
-    "ethereum_usd": 1592.94,
-    "gold_inr_10g": 110800.64
-  },
-  {
-    "date": "2026-12-04",
     "time": "22:30",
     "top_indian": [
       {
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 47786,
     "ethereum_usd": 1463.85,
     "gold_inr_10g": 111058.96
+  },
+  {
+    "date": "2026-12-13",
+    "time": "16:00",
+    "top_indian": [
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 14.02,
+        "currency": "INR"
+      },
+      {
+        "name": "SWIGGY LIMITED",
+        "symbol": "SWIGGY.NS",
+        "price": 217.23,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.73,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 127.53,
+        "currency": "USD"
+      },
+      {
+        "name": "Space Exploration Technologies ",
+        "symbol": "SPCX",
+        "price": 144.76,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 121.64,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 47818,
+    "ethereum_usd": 1481.14,
+    "gold_inr_10g": 111030.88
   }
 ]
