@@ -4114,3 +4114,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-12 (20:19)
 > "My ears do more than just frame my face."
 > — Piccolo (Dragon Ball)
+
+## 2026-12-13 (16:00)
+> "If the father's responsibility is to protect the child... then my responsibility is to exceed the father."
+> — Naruto Uzumaki (Naruto)
