@@ -3340,3 +3340,6 @@
 
 ## 2026-12-13 (16:00)
 - [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+
+## 2026-12-14 (00:08)
+- [Ask HN: What are you working on? (December 2026)]()
