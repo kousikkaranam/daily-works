@@ -4118,3 +4118,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-13 (16:00)
 > "If the father's responsibility is to protect the child... then my responsibility is to exceed the father."
 > — Naruto Uzumaki (Naruto)
+
+## 2026-12-14 (00:08)
+> "Ugly?! Who you callin' ugly?! C'mere you mouse!"
+> — Kazuma Kuwabara (Yu Yu Hakusho)
