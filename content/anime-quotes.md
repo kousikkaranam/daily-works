@@ -4122,3 +4122,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-14 (00:08)
 > "Ugly?! Who you callin' ugly?! C'mere you mouse!"
 > — Kazuma Kuwabara (Yu Yu Hakusho)
+
+## 2026-12-14 (15:25)
+> "Put a steel mask on your face and armor on your heart."
+> — Koko Hekmatyar (Jormungand)

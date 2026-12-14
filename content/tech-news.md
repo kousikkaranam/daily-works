@@ -3343,3 +3343,6 @@
 
 ## 2026-12-14 (00:08)
 - [Ask HN: What are you working on? (December 2026)]()
+
+## 2026-12-14 (15:25)
+- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)

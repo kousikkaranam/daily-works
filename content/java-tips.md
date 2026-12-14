@@ -2753,3 +2753,6 @@ How do I get cloudwatch agent to send jmx metrics to cloud watch in ECS
 
 ## 2026-12-12 (01:55)
 How to Insert binary data with in insert query into Postgresql using jdbc
+
+## 2026-12-14 (15:25)
+Weblogic Ant JWSC task to generate a webservice war file
