@@ -3346,3 +3346,6 @@
 
 ## 2026-12-14 (15:25)
 - [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
+
+## 2026-12-15 (21:42)
+- [Ask HN: How do I stop getting dumber]()
