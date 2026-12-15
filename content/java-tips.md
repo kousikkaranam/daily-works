@@ -2756,3 +2756,6 @@ How to Insert binary data with in insert query into Postgresql using jdbc
 
 ## 2026-12-14 (15:25)
 Weblogic Ant JWSC task to generate a webservice war file
+
+## 2026-12-15 (21:42)
+Unsafe Object binding Checkmarx
