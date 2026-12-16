@@ -2771,3 +2771,6 @@ Keycloak public vs confidental client
 
 ## 2026-12-16 (19:08)
 Fixing deprecated SimpleMongoDbFactory to SimpleMongoClientDbFactory break Embedded Mongo tests
+
+## 2026-12-16 (22:38)
+Infinispan 16.3.1 / WildFly 41: No marshaller registered for Protobuf type java.util.* ou java.math.*

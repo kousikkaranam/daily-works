@@ -4146,3 +4146,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-16 (19:08)
 > "It is my perception, that a true friend never relies on another's dream. A person with the potential to be my true friend, must be able to find his reason for life without my help. And, he would have to put his heart and soul into protecting his dream. He would never hesitate to fight for his dream, even against me. For me, a true friend is one who stands equal on those terms."
 > — Griffith (Berserk)
+
+## 2026-12-16 (22:38)
+> "I don’t need to believe in God to believe in myself."
+> — Genjo Sanzo (Saiyuki)
