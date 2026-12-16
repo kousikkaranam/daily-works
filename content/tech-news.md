@@ -3361,3 +3361,6 @@
 
 ## 2026-12-16 (19:08)
 - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+
+## 2026-12-16 (22:38)
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
