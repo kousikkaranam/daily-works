@@ -2765,3 +2765,6 @@ What is the .github/modernize/.runtime/agent-hooks folder, and why is it automat
 
 ## 2026-12-16 (12:10)
 How to fix java.lang.NoClassDefFoundError in Netbeans? [duplicate]
+
+## 2026-12-16 (13:29)
+Keycloak public vs confidental client
