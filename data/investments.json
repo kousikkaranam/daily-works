@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-12-06",
-    "time": "08:39",
-    "top_indian": [
-      {
-        "name": "OLA ELECTRIC MOBILITY LTD",
-        "symbol": "OLAELEC.NS",
-        "price": 34.0,
-        "currency": "INR"
-      },
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 15.34,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.94,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 138.81,
-        "currency": "USD"
-      },
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 126.0,
-        "currency": "USD"
-      },
-      {
-        "name": "Sandisk Corporation",
-        "symbol": "SNDK",
-        "price": 102.46,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 43871,
-    "ethereum_usd": 1394.76,
-    "gold_inr_10g": 113595.51
-  },
-  {
-    "date": "2026-12-06",
     "time": "10:24",
     "top_indian": [
       {
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 43839,
     "ethereum_usd": 1372.23,
     "gold_inr_10g": 107825.09
+  },
+  {
+    "date": "2026-12-16",
+    "time": "19:08",
+    "top_indian": [
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 13.82,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.21,
+        "currency": "INR"
+      },
+      {
+        "name": "BANK OF MAHARASHTRA",
+        "symbol": "MAHABANK.NS",
+        "price": 94.85,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 121.98,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 133.7,
+        "currency": "USD"
+      },
+      {
+        "name": "Space Exploration Technologies ",
+        "symbol": "SPCX",
+        "price": 148.97,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 43465,
+    "ethereum_usd": 1342.66,
+    "gold_inr_10g": 107717.62
   }
 ]
