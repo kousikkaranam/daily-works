@@ -2762,3 +2762,6 @@ Unsafe Object binding Checkmarx
 
 ## 2026-12-16 (03:57)
 What is the .github/modernize/.runtime/agent-hooks folder, and why is it automatically created in VS Code when using Java?
+
+## 2026-12-16 (12:10)
+How to fix java.lang.NoClassDefFoundError in Netbeans? [duplicate]
