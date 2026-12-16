@@ -2759,3 +2759,6 @@ Weblogic Ant JWSC task to generate a webservice war file
 
 ## 2026-12-15 (21:42)
 Unsafe Object binding Checkmarx
+
+## 2026-12-16 (03:57)
+What is the .github/modernize/.runtime/agent-hooks folder, and why is it automatically created in VS Code when using Java?
