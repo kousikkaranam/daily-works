@@ -3358,3 +3358,6 @@
 
 ## 2026-12-16 (13:29)
 - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+
+## 2026-12-16 (19:08)
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)

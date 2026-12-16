@@ -2768,3 +2768,6 @@ How to fix java.lang.NoClassDefFoundError in Netbeans? [duplicate]
 
 ## 2026-12-16 (13:29)
 Keycloak public vs confidental client
+
+## 2026-12-16 (19:08)
+Fixing deprecated SimpleMongoDbFactory to SimpleMongoClientDbFactory break Embedded Mongo tests
