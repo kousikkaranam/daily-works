@@ -3349,3 +3349,6 @@
 
 ## 2026-12-15 (21:42)
 - [Ask HN: How do I stop getting dumber]()
+
+## 2026-12-16 (03:57)
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
