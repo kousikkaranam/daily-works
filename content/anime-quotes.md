@@ -4154,3 +4154,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-17 (06:59)
 > "Not knowing everything in this world is fun."
 > — Akise Aru (The Future Diary)
+
+## 2026-12-17 (08:28)
+> "This silence belongs to us... and every single person out there, is waiting for us to fill it with something."
+> — Kousei Arima (Your Lie in April)

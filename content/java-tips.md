@@ -2774,3 +2774,6 @@ Fixing deprecated SimpleMongoDbFactory to SimpleMongoClientDbFactory break Embed
 
 ## 2026-12-16 (22:38)
 Infinispan 16.3.1 / WildFly 41: No marshaller registered for Protobuf type java.util.* ou java.math.*
+
+## 2026-12-17 (08:28)
+IWAB0399E Error in generating Java from WSDL: java.io.IOException: Type {http://www.w3.org/2001/XMLSchema}array is referenced but not defined

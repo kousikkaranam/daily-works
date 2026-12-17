@@ -3367,3 +3367,6 @@
 
 ## 2026-12-17 (06:59)
 - [The end of Anna's Archive](https://annas-archive.gl/)
+
+## 2026-12-17 (08:28)
+- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
