@@ -2777,3 +2777,6 @@ Infinispan 16.3.1 / WildFly 41: No marshaller registered for Protobuf type java.
 
 ## 2026-12-17 (08:28)
 IWAB0399E Error in generating Java from WSDL: java.io.IOException: Type {http://www.w3.org/2001/XMLSchema}array is referenced but not defined
+
+## 2026-12-17 (19:44)
+What is the correct way of creating a defensive copy in a constructor

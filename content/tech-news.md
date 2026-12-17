@@ -3370,3 +3370,6 @@
 
 ## 2026-12-17 (08:28)
 - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+
+## 2026-12-17 (19:44)
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
