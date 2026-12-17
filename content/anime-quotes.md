@@ -4158,3 +4158,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-17 (08:28)
 > "This silence belongs to us... and every single person out there, is waiting for us to fill it with something."
 > — Kousei Arima (Your Lie in April)
+
+## 2026-12-17 (19:44)
+> "You shouldn't want to be like me, I'm... just trying to act cool. No matter how scary it is, how hard it is, I can't talk to anyone about it. I always cry alone. Being a Magical Girl isn't good at all."
+> — Mami Tomoe (Puella Magi Madoka Magica)
