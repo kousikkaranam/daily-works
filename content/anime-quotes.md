@@ -4166,3 +4166,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-18 (08:18)
 > "Do you think it's possible to send Flame Alchemy through the phone and burn someones ears off?"
 > — Roy Mustang (Fullmetal Alchemist)
+
+## 2026-12-18 (15:21)
+> "To me, death is not the scariest thing at all."
+> — Mikan Sakura (Gakuen Alice)
