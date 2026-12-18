@@ -3373,3 +3373,6 @@
 
 ## 2026-12-17 (19:44)
 - [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
+
+## 2026-12-18 (06:22)
+- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
