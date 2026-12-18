@@ -3382,3 +3382,6 @@
 
 ## 2026-12-18 (15:21)
 - [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+
+## 2026-12-18 (19:45)
+- [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
