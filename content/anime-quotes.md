@@ -4170,3 +4170,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-18 (15:21)
 > "To me, death is not the scariest thing at all."
 > — Mikan Sakura (Gakuen Alice)
+
+## 2026-12-18 (19:45)
+> "There is nothing outside of yourself that can ever enable you to get better, stronger, richer, quicker, or smarter. Everything is within. Everything exists. Seek nothing outside of yourself."
+> — Miyamoto Musashi (Vagabond)
