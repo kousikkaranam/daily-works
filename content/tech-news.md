@@ -3379,3 +3379,6 @@
 
 ## 2026-12-18 (08:18)
 - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+
+## 2026-12-18 (15:21)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
