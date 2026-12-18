@@ -2780,3 +2780,6 @@ IWAB0399E Error in generating Java from WSDL: java.io.IOException: Type {http://
 
 ## 2026-12-17 (19:44)
 What is the correct way of creating a defensive copy in a constructor
+
+## 2026-12-18 (06:22)
+what is the default page for spring-mvc application
