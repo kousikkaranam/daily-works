@@ -3376,3 +3376,6 @@
 
 ## 2026-12-18 (06:22)
 - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+
+## 2026-12-18 (08:18)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)

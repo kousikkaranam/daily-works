@@ -4162,3 +4162,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-17 (19:44)
 > "You shouldn't want to be like me, I'm... just trying to act cool. No matter how scary it is, how hard it is, I can't talk to anyone about it. I always cry alone. Being a Magical Girl isn't good at all."
 > — Mami Tomoe (Puella Magi Madoka Magica)
+
+## 2026-12-18 (08:18)
+> "Do you think it's possible to send Flame Alchemy through the phone and burn someones ears off?"
+> — Roy Mustang (Fullmetal Alchemist)
