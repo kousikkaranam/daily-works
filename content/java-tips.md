@@ -2798,3 +2798,6 @@ Check if returned value is not null and if so assign it, in one line, with one m
 
 ## 2026-12-19 (06:00)
 How to Click Random element from a list of elements returned by a search
+
+## 2026-12-19 (07:56)
+How to calculate a signature with EVP_Sign functions
