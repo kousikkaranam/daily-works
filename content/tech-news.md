@@ -3385,3 +3385,15 @@
 
 ## 2026-12-18 (19:45)
 - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
+
+## 2026-12-19 (06:00)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+
+## 2026-12-19 (06:00)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+
+## 2026-12-19 (06:00)
+- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
+
+## 2026-12-19 (06:00)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
