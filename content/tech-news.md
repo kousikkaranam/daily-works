@@ -3400,3 +3400,6 @@
 
 ## 2026-12-19 (07:56)
 - [42% of websites that accepted "Reject all" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
+
+## 2026-12-19 (14:40)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)

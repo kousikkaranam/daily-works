@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "time": "16:53",
-    "top_indian": [
-      {
-        "name": "TRIDENT LIMITED",
-        "symbol": "TRIDENT.NS",
-        "price": 27.9,
-        "currency": "INR"
-      },
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 15.03,
-        "currency": "INR"
-      },
-      {
-        "name": "OLA ELECTRIC MOBILITY LTD",
-        "symbol": "OLAELEC.NS",
-        "price": 33.81,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 127.0908,
-        "currency": "USD"
-      },
-      {
-        "name": "The AES Corporation",
-        "symbol": "AES",
-        "price": 15.04,
-        "currency": "USD"
-      },
-      {
-        "name": "Sandisk Corporation",
-        "symbol": "SNDK",
-        "price": 88.5497,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 47565,
-    "ethereum_usd": 1467.3,
-    "gold_inr_10g": 111165.63
-  },
-  {
     "date": "2026-12-11",
     "time": "02:00",
     "top_indian": [
@@ -1407,6 +1360,53 @@
     ],
     "bitcoin_usd": 47219,
     "ethereum_usd": 1574.91,
+    "gold_inr_10g": 108744.90
+  },
+  {
+    "date": "2026-12-19",
+    "time": "14:40",
+    "top_indian": [
+      {
+        "name": "ORAVEL STAYS LIMITED",
+        "symbol": "PRISMOYO.NS",
+        "price": 14.47,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.05,
+        "currency": "INR"
+      },
+      {
+        "name": "YES BANK LIMITED",
+        "symbol": "YESBANK.NS",
+        "price": 18.58,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 155.07,
+        "currency": "USD"
+      },
+      {
+        "name": "Space Exploration Technologies ",
+        "symbol": "SPCX",
+        "price": 154.0,
+        "currency": "USD"
+      },
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 141.22,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 47299,
+    "ethereum_usd": 1562.09,
     "gold_inr_10g": 108744.90
   }
 ]
