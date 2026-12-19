@@ -3385,3 +3385,6 @@
 
 ## 2026-12-18 (19:45)
 - [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
+
+## 2026-12-19 (06:00)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)

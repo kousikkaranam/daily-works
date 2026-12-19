@@ -2786,3 +2786,6 @@ what is the default page for spring-mvc application
 
 ## 2026-12-18 (08:18)
 Netbeans GUI Background Color Change on Button Press
+
+## 2026-12-19 (06:00)
+How to select a value from input type dropdown using selenium webdriver?
