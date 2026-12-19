@@ -2795,3 +2795,6 @@ Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifica
 
 ## 2026-12-19 (06:00)
 Check if returned value is not null and if so assign it, in one line, with one method call
+
+## 2026-12-19 (06:00)
+How to Click Random element from a list of elements returned by a search
