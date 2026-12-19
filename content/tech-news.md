@@ -3388,3 +3388,6 @@
 
 ## 2026-12-19 (06:00)
 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+
+## 2026-12-19 (06:00)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)

@@ -2789,3 +2789,6 @@ Netbeans GUI Background Color Change on Button Press
 
 ## 2026-12-19 (06:00)
 How to select a value from input type dropdown using selenium webdriver?
+
+## 2026-12-19 (06:00)
+Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifications
