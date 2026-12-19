@@ -3391,3 +3391,6 @@
 
 ## 2026-12-19 (06:00)
 - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+
+## 2026-12-19 (06:00)
+- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)

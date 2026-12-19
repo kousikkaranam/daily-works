@@ -2792,3 +2792,6 @@ How to select a value from input type dropdown using selenium webdriver?
 
 ## 2026-12-19 (06:00)
 Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifications
+
+## 2026-12-19 (06:00)
+Check if returned value is not null and if so assign it, in one line, with one method call
