@@ -3397,3 +3397,6 @@
 
 ## 2026-12-19 (06:00)
 - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+
+## 2026-12-19 (07:56)
+- [42% of websites that accepted "Reject all" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
