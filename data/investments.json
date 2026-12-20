@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-12-11",
-    "time": "02:00",
-    "top_indian": [
-      {
-        "name": "TRIDENT LIMITED",
-        "symbol": "TRIDENT.NS",
-        "price": 27.9,
-        "currency": "INR"
-      },
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 15.03,
-        "currency": "INR"
-      },
-      {
-        "name": "OLA ELECTRIC MOBILITY LTD",
-        "symbol": "OLAELEC.NS",
-        "price": 33.81,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 125.57,
-        "currency": "USD"
-      },
-      {
-        "name": "NIO Inc.",
-        "symbol": "NIO",
-        "price": 2.48,
-        "currency": "USD"
-      },
-      {
-        "name": "Space Exploration Technologies ",
-        "symbol": "SPCX",
-        "price": 139.22,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 47229,
-    "ethereum_usd": 1456.94,
-    "gold_inr_10g": 109219.99
-  },
-  {
-    "date": "2026-12-11",
     "time": "16:12",
     "top_indian": [
       {
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 47299,
     "ethereum_usd": 1562.09,
     "gold_inr_10g": 108744.90
+  },
+  {
+    "date": "2026-12-20",
+    "time": "05:58",
+    "top_indian": [
+      {
+        "name": "ORAVEL STAYS LIMITED",
+        "symbol": "PRISMOYO.NS",
+        "price": 14.47,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 11.05,
+        "currency": "INR"
+      },
+      {
+        "name": "YES BANK LIMITED",
+        "symbol": "YESBANK.NS",
+        "price": 18.58,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 141.22,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 155.07,
+        "currency": "USD"
+      },
+      {
+        "name": "Intel Corporation",
+        "symbol": "INTC",
+        "price": 58.8,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 46404,
+    "ethereum_usd": 1545.24,
+    "gold_inr_10g": 108977.15
   }
 ]
