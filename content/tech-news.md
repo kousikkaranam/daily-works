@@ -3406,3 +3406,6 @@
 
 ## 2026-12-20 (05:58)
 - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
+
+## 2026-12-20 (08:12)
+- [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)

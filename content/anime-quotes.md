@@ -4198,3 +4198,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-20 (05:58)
 > "That's ridiculous. People usually have a stereotypical idea, or an assumption like that and that's what creates a blind spot"
 > — Donquixote Doflamingo (One Piece)
+
+## 2026-12-20 (08:12)
+> "I've forged my own way alone. While you were consoling and fighting with one another, I faced everything myself, head on. Now look at how strong I am."
+> — Hachiman Hikigaya (My Teen Romantic Comedy SNAFU)
