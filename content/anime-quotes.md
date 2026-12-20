@@ -4194,3 +4194,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-19 (07:56)
 > "[about Ulquiorra Cifer, after he takes out Ichigo] I'll teach him what happens when you steal someone else's prey."
 > — Grimmjow Jeagerjaques (Bleach)
+
+## 2026-12-20 (05:58)
+> "That's ridiculous. People usually have a stereotypical idea, or an assumption like that and that's what creates a blind spot"
+> — Donquixote Doflamingo (One Piece)

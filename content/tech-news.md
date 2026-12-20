@@ -3403,3 +3403,6 @@
 
 ## 2026-12-19 (14:40)
 - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+
+## 2026-12-20 (05:58)
+- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
