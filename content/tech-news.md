@@ -3415,3 +3415,6 @@
 
 ## 2026-12-21 (18:13)
 - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
+
+## 2026-12-21 (22:38)
+- [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)

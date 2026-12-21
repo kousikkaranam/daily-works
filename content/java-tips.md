@@ -2807,3 +2807,6 @@ Java timeout function is not working for my below codes
 
 ## 2026-12-21 (18:13)
 How to Set SSLv3 on Websphere?
+
+## 2026-12-21 (22:38)
+convert getSampleModel to SinglePixelPackedSampleModel
