@@ -4202,3 +4202,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-20 (08:12)
 > "I've forged my own way alone. While you were consoling and fighting with one another, I faced everything myself, head on. Now look at how strong I am."
 > — Hachiman Hikigaya (My Teen Romantic Comedy SNAFU)
+
+## 2026-12-21 (07:00)
+> "Confidence is a temporary condition, that lasts until you actually understand the situation."
+> — Larry Bison (Space Brothers)
