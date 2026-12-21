@@ -3412,3 +3412,6 @@
 
 ## 2026-12-21 (07:00)
 - [7,500 GitHub repos adopted MITNC in 48 hours](https://mitncpulse.dev/)
+
+## 2026-12-21 (18:13)
+- [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
