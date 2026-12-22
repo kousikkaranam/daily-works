@@ -3424,3 +3424,6 @@
 
 ## 2026-12-22 (08:56)
 - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+
+## 2026-12-22 (20:51)
+- [Blood – Programming Language](https://github.com/anomalyco/blood)
