@@ -2813,3 +2813,6 @@ convert getSampleModel to SinglePixelPackedSampleModel
 
 ## 2026-12-22 (07:26)
 Transferring Data from Java to Python for Training ML Model [closed]
+
+## 2026-12-22 (08:56)
+@ConfigurationProperties on fields

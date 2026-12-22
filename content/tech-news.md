@@ -3421,3 +3421,6 @@
 
 ## 2026-12-22 (07:26)
 - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+
+## 2026-12-22 (08:56)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
