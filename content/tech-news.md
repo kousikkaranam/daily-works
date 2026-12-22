@@ -3418,3 +3418,6 @@
 
 ## 2026-12-21 (22:38)
 - [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
+
+## 2026-12-22 (07:26)
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
