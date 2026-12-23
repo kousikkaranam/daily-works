@@ -2819,3 +2819,6 @@ Transferring Data from Java to Python for Training ML Model [closed]
 
 ## 2026-12-22 (20:51)
 Resultset throws syntax error when there are no records in database
+
+## 2026-12-23 (06:58)
+Spring boot does not show custom error when exception is thrown
