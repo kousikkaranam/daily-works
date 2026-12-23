@@ -2825,3 +2825,6 @@ Spring boot does not show custom error when exception is thrown
 
 ## 2026-12-23 (08:49)
 How to Oracle XMLTYPE in Hibernate
+
+## 2026-12-23 (20:42)
+Is this an idiomatic way to use Java 8 Optional to provide default values for null fields?
