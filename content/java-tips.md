@@ -2822,3 +2822,6 @@ Resultset throws syntax error when there are no records in database
 
 ## 2026-12-23 (06:58)
 Spring boot does not show custom error when exception is thrown
+
+## 2026-12-23 (08:49)
+How to Oracle XMLTYPE in Hibernate

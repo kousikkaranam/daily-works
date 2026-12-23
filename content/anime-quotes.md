@@ -4218,3 +4218,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-22 (08:56)
 > "Those who seek out the truth must not be arrogant. You must not laugh at miracles just because they cannot be explained scientifically. You must not turn away from the beauty of this world."
 > — Ichinose Kotomi (Clannad)
+
+## 2026-12-23 (08:49)
+> "A man who inflicts suffering can't rest. His guilty mind won't allow it. But today, I can finally close my eyes to the living nightmare. And lay down, knowing that I won't wake again."
+> — Scar (Fullmetal Alchemist)

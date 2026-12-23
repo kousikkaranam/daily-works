@@ -3430,3 +3430,6 @@
 
 ## 2026-12-23 (06:58)
 - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+
+## 2026-12-23 (08:49)
+- [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
