@@ -3433,3 +3433,6 @@
 
 ## 2026-12-23 (08:49)
 - [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
+
+## 2026-12-23 (15:59)
+- [Tell HN: Claude Is Stopping My Everything]()

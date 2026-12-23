@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "time": "15:25",
-    "top_indian": [
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 13.35,
-        "currency": "INR"
-      },
-      {
-        "name": "GMR AIRPORTS LIMITED",
-        "symbol": "GMRAIRPORT.NS",
-        "price": 92.93,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.34,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 128.3,
-        "currency": "USD"
-      },
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 127.3,
-        "currency": "USD"
-      },
-      {
-        "name": "Sandisk Corporation",
-        "symbol": "SNDK",
-        "price": 93.03,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 47060,
-    "ethereum_usd": 1467.54,
-    "gold_inr_10g": 109462.89
-  },
-  {
     "date": "2026-12-15",
     "time": "21:42",
     "top_indian": [
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 47202,
     "ethereum_usd": 1519.21,
     "gold_inr_10g": 107593.21
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:59",
+    "top_indian": [
+      {
+        "name": null,
+        "symbol": "NETWORK18-BL.NS",
+        "price": 22.65,
+        "currency": "INR"
+      },
+      {
+        "name": "VODAFONE IDEA LIMITED",
+        "symbol": "IDEA.NS",
+        "price": 10.86,
+        "currency": "INR"
+      },
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 13.18,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 149.5,
+        "currency": "USD"
+      },
+      {
+        "name": "USA Rare Earth, Inc.",
+        "symbol": "USAR",
+        "price": 6.5117,
+        "currency": "USD"
+      },
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 135.49,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 46558,
+    "ethereum_usd": 1497.1,
+    "gold_inr_10g": 106798.22
   }
 ]

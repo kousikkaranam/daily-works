@@ -4222,3 +4222,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-23 (08:49)
 > "A man who inflicts suffering can't rest. His guilty mind won't allow it. But today, I can finally close my eyes to the living nightmare. And lay down, knowing that I won't wake again."
 > — Scar (Fullmetal Alchemist)
+
+## 2026-12-23 (15:59)
+> "It's a waste of time to bother with anything uncertain."
+> — Shizuku Mizutani (My Little Monster)
