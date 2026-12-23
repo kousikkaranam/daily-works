@@ -4226,3 +4226,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-23 (15:59)
 > "It's a waste of time to bother with anything uncertain."
 > — Shizuku Mizutani (My Little Monster)
+
+## 2026-12-23 (20:42)
+> "Sharing your secret with someone means you involve them in your problems. It may make things easier for you, but your family could end up suffering for it too."
+> — Mayoi Hachikuji (Nisemonogatari)
