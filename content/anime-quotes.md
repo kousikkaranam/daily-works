@@ -4230,3 +4230,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-23 (20:42)
 > "Sharing your secret with someone means you involve them in your problems. It may make things easier for you, but your family could end up suffering for it too."
 > — Mayoi Hachikuji (Nisemonogatari)
+
+## 2026-12-24 (08:53)
+> "There are times when working hard may not be enough. But those who succeed worked hard."
+> — Coach Kamogawa (Hajime no Ippo)
