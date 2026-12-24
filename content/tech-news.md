@@ -3439,3 +3439,6 @@
 
 ## 2026-12-23 (20:42)
 - [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
+
+## 2026-12-24 (08:53)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)

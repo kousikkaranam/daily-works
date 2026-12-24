@@ -2828,3 +2828,6 @@ How to Oracle XMLTYPE in Hibernate
 
 ## 2026-12-23 (20:42)
 Is this an idiomatic way to use Java 8 Optional to provide default values for null fields?
+
+## 2026-12-24 (08:53)
+Cannot resolve reference to bean &#x27;jpaSharedEM_entityManagerFactory&#x27;
