@@ -3442,3 +3442,6 @@
 
 ## 2026-12-24 (08:53)
 - [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+
+## 2026-12-25 (15:59)
+- [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
