@@ -4238,3 +4238,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-26 (07:04)
 > "I’m into girls like Jennifer Lawrence. Nice to meet you!"
 > — Yuji Itadori (Jujutsu Kaisen)
+
+## 2026-12-26 (15:17)
+> "Are you helping because you're a doctor? Or is it because you're a Witch?"
+> — Franken Stein (Soul Eater)
