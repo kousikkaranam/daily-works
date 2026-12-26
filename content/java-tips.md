@@ -2831,3 +2831,6 @@ Is this an idiomatic way to use Java 8 Optional to provide default values for nu
 
 ## 2026-12-24 (08:53)
 Cannot resolve reference to bean &#x27;jpaSharedEM_entityManagerFactory&#x27;
+
+## 2026-12-26 (07:04)
+How to add action listener to JComboBox [duplicate]
