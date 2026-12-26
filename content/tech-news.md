@@ -3448,3 +3448,6 @@
 
 ## 2026-12-26 (07:04)
 - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
+
+## 2026-12-26 (15:17)
+- [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)

@@ -2834,3 +2834,6 @@ Cannot resolve reference to bean &#x27;jpaSharedEM_entityManagerFactory&#x27;
 
 ## 2026-12-26 (07:04)
 How to add action listener to JComboBox [duplicate]
+
+## 2026-12-26 (15:17)
+Java: How to control JPanel aspect ratio?
