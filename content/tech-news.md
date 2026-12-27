@@ -3457,3 +3457,6 @@
 
 ## 2026-12-27 (15:40)
 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+
+## 2026-12-27 (19:48)
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
