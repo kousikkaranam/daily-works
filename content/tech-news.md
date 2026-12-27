@@ -3454,3 +3454,6 @@
 
 ## 2026-12-27 (06:56)
 - [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
+
+## 2026-12-27 (15:40)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)

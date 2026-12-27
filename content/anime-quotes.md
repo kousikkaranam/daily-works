@@ -4242,3 +4242,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-26 (15:17)
 > "Are you helping because you're a doctor? Or is it because you're a Witch?"
 > — Franken Stein (Soul Eater)
+
+## 2026-12-27 (15:40)
+> "The reward for ambition too great... is self destruction."
+> — Guts (Berserk)
