@@ -3451,3 +3451,6 @@
 
 ## 2026-12-26 (15:17)
 - [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
+
+## 2026-12-27 (06:56)
+- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)

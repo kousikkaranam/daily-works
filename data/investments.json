@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "time": "22:38",
-    "top_indian": [
-      {
-        "name": "PC JEWELLER LTD",
-        "symbol": "PCJEWELLER.NS",
-        "price": 13.82,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 11.21,
-        "currency": "INR"
-      },
-      {
-        "name": "BANK OF MAHARASHTRA",
-        "symbol": "MAHABANK.NS",
-        "price": 94.85,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 123.28,
-        "currency": "USD"
-      },
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 131.4,
-        "currency": "USD"
-      },
-      {
-        "name": "Space Exploration Technologies ",
-        "symbol": "SPCX",
-        "price": 147.21,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 44180,
-    "ethereum_usd": 1358.56,
-    "gold_inr_10g": 108299.94
-  },
-  {
     "date": "2026-12-17",
     "time": "06:59",
     "top_indian": [
@@ -1408,5 +1361,52 @@
     "bitcoin_usd": 49327,
     "ethereum_usd": 1577.29,
     "gold_inr_10g": 108684.04
+  },
+  {
+    "date": "2026-12-27",
+    "time": "06:56",
+    "top_indian": [
+      {
+        "name": "ORAVEL STAYS LIMITED",
+        "symbol": "PRISMOYO.NS",
+        "price": 17.5,
+        "currency": "INR"
+      },
+      {
+        "name": "NETWORK18 MEDIA & INV LTD",
+        "symbol": "NETWORK18-BL.NS",
+        "price": 22.65,
+        "currency": "INR"
+      },
+      {
+        "name": "YES BANK LIMITED",
+        "symbol": "YESBANK.NS",
+        "price": 19.69,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 141.83,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 157.05,
+        "currency": "USD"
+      },
+      {
+        "name": "IREN LIMITED",
+        "symbol": "IREN",
+        "price": 13.74,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 49284,
+    "ethereum_usd": 1581.12,
+    "gold_inr_10g": 108689.69
   }
 ]
