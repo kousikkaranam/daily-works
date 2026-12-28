@@ -2840,3 +2840,6 @@ Java: How to control JPanel aspect ratio?
 
 ## 2026-12-28 (07:53)
 Java classloader for all classes in a jar
+
+## 2026-12-28 (09:51)
+When should I use constructor injection instead of field injection in Spring Boot? [duplicate]

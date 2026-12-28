@@ -3463,3 +3463,6 @@
 
 ## 2026-12-28 (07:53)
 - [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
+
+## 2026-12-28 (09:51)
+- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
