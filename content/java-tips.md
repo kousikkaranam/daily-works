@@ -2837,3 +2837,6 @@ How to add action listener to JComboBox [duplicate]
 
 ## 2026-12-26 (15:17)
 Java: How to control JPanel aspect ratio?
+
+## 2026-12-28 (07:53)
+Java classloader for all classes in a jar
