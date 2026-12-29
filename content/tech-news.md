@@ -3472,3 +3472,6 @@
 
 ## 2026-12-29 (09:39)
 - [Claymation with Three.js](https://github.com/fournarin/claymation)
+
+## 2026-12-29 (16:47)
+- [Times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)

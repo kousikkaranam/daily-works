@@ -2846,3 +2846,6 @@ When should I use constructor injection instead of field injection in Spring Boo
 
 ## 2026-12-29 (09:39)
 Firebase UI authentication with google fails with message (code:10 message:10)
+
+## 2026-12-29 (16:47)
+Generating XML from a fixed template with dynamic and repeating sections
