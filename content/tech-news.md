@@ -3466,3 +3466,6 @@
 
 ## 2026-12-28 (09:51)
 - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+
+## 2026-12-29 (07:58)
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
