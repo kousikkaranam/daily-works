@@ -4258,3 +4258,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-28 (09:51)
 > "People live to save themselves."
 > — Sakunosuke Oda (Bungo Stray Dogs)
+
+## 2026-12-29 (07:58)
+> "What's past is past. I cannot redo it, nor go back to it. I have escaped from that scene and still continue to live. All I can do is look forward."
+> — Emiya Shirou (Fate/stay night)
