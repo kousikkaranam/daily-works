@@ -2843,3 +2843,6 @@ Java classloader for all classes in a jar
 
 ## 2026-12-28 (09:51)
 When should I use constructor injection instead of field injection in Spring Boot? [duplicate]
+
+## 2026-12-29 (09:39)
+Firebase UI authentication with google fails with message (code:10 message:10)
