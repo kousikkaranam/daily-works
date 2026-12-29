@@ -3469,3 +3469,6 @@
 
 ## 2026-12-29 (07:58)
 - [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+
+## 2026-12-29 (09:39)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)

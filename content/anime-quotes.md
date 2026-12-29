@@ -4262,3 +4262,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-29 (07:58)
 > "What's past is past. I cannot redo it, nor go back to it. I have escaped from that scene and still continue to live. All I can do is look forward."
 > — Emiya Shirou (Fate/stay night)
+
+## 2026-12-29 (09:39)
+> "I don’t know how I’ll feel when I’m dead, But I don’t want to regret the way I lived."
+> — Yuji Itadori (Jujutsu Kaisen)
