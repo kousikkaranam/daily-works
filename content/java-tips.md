@@ -2852,3 +2852,6 @@ Generating XML from a fixed template with dynamic and repeating sections
 
 ## 2026-12-30 (07:45)
 Java Scanner next(&quot;.&quot;) give me java.util.InputMismatchException
+
+## 2026-12-30 (09:22)
+How does the Java compiler process Unicode escapes of isolated surrogate code points in the first step of lexical translations?
