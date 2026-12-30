@@ -3475,3 +3475,6 @@
 
 ## 2026-12-29 (16:47)
 - [Times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
+
+## 2026-12-30 (07:45)
+- [Europe's Electricity, Live](https://380kv.eu/)
