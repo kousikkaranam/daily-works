@@ -4274,3 +4274,8 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 ## 2026-12-30 (07:45)
 > "Don't believe in the me that believe in you, don't believe in the you that believes in me, believe in yourself who believes in you!"
 > — Kamina (Gurren Lagann)
+
+## 2026-12-30 (21:25)
+> "The present isn't everything, but there are things you can only do now, things you can only find here. 
+It's now or never. Think, Writhe, Struggle and agonize. If not, what you are going through isn’t genuine."
+> — Shizuka Hiratsuka (My Teen Romantic Comedy SNAFU TOO!)
