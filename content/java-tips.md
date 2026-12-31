@@ -2858,3 +2858,6 @@ How does the Java compiler process Unicode escapes of isolated surrogate code po
 
 ## 2026-12-31 (07:47)
 Android Webview ERR_NAME_NOT_RESOLVED loading an URL
+
+## 2026-12-31 (21:24)
+How can I read properties file through FileInputStream in java (ubuntu)

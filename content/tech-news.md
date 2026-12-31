@@ -3490,3 +3490,6 @@
 
 ## 2026-12-31 (09:28)
 - [Computer, Please](https://computerplease.dev/)
+
+## 2026-12-31 (21:24)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
