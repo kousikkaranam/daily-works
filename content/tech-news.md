@@ -3484,3 +3484,6 @@
 
 ## 2026-12-30 (21:25)
 - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+
+## 2026-12-31 (07:47)
+- [Computer, Please](https://computerplease.dev/)

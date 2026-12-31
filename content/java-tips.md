@@ -2855,3 +2855,6 @@ Java Scanner next(&quot;.&quot;) give me java.util.InputMismatchException
 
 ## 2026-12-30 (09:22)
 How does the Java compiler process Unicode escapes of isolated surrogate code points in the first step of lexical translations?
+
+## 2026-12-31 (07:47)
+Android Webview ERR_NAME_NOT_RESOLVED loading an URL

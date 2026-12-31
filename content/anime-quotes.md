@@ -4279,3 +4279,7 @@ Someone you praised as “cool” until yesterday is “stuck up” today; someo
 > "The present isn't everything, but there are things you can only do now, things you can only find here. 
 It's now or never. Think, Writhe, Struggle and agonize. If not, what you are going through isn’t genuine."
 > — Shizuka Hiratsuka (My Teen Romantic Comedy SNAFU TOO!)
+
+## 2026-12-31 (07:47)
+> "If so many people believe in this, the lies will become reality. That's the so called group mentality."
+> — Sakamoto Yuuji (Baka & Test - Summon the Beasts)
