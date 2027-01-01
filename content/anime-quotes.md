@@ -4287,3 +4287,7 @@ It's now or never. Think, Writhe, Struggle and agonize. If not, what you are goi
 ## 2026-12-31 (21:24)
 > "No matter where you are, people find a way to entertain themselves."
 > — Shuusei Kagari (Psycho-Pass)
+
+## 2027-01-01 (07:58)
+> "Those who do well, respect their chances. Those who pass on chances, may never be presented with that chance again."
+> — Detective Conan (Case Closed)

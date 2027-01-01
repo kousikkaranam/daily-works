@@ -3493,3 +3493,6 @@
 
 ## 2026-12-31 (21:24)
 - ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+
+## 2027-01-01 (07:58)
+- [Another jaguar spotted in Arizona, raising hope for species in US](https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91)
