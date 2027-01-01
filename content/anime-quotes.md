@@ -4291,3 +4291,7 @@ It's now or never. Think, Writhe, Struggle and agonize. If not, what you are goi
 ## 2027-01-01 (07:58)
 > "Those who do well, respect their chances. Those who pass on chances, may never be presented with that chance again."
 > — Detective Conan (Case Closed)
+
+## 2027-01-01 (09:48)
+> "I hate memories. Because reality is better than memories. A reality where I exist and you're here right next to me."
+> — Motoharu Yano (We Were There)
