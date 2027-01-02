@@ -3505,3 +3505,6 @@
 
 ## 2027-01-02 (07:37)
 - [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+
+## 2027-01-02 (11:53)
+- [My 250-kilowatt home radar system](https://beala.substack.com/p/my-250-kilowatt-home-radar-system)
