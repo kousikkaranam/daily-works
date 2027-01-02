@@ -3508,3 +3508,6 @@
 
 ## 2027-01-02 (11:53)
 - [My 250-kilowatt home radar system](https://beala.substack.com/p/my-250-kilowatt-home-radar-system)
+
+## 2027-01-02 (15:52)
+- [Greece becomes first EU country to ban social media for children under 15](https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15)

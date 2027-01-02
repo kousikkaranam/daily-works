@@ -2873,3 +2873,6 @@ HBase : Failed to store data (org.apache.hadoop.hbase.client.RetriesExhaustedWit
 
 ## 2027-01-02 (11:53)
 Reading keystore.p12:Private key not stored as PKCS#8 EncryptedPrivateKeyInfo: java.io.IOException: overrun, bytes = 261
+
+## 2027-01-02 (15:52)
+Thread Safe Singletons in Java
