@@ -1,53 +1,6 @@
 [
   {
     "date": "2026-12-22",
-    "time": "07:26",
-    "top_indian": [
-      {
-        "name": "ORAVEL STAYS LIMITED",
-        "symbol": "PRISMOYO.NS",
-        "price": 14.86,
-        "currency": "INR"
-      },
-      {
-        "name": "VODAFONE IDEA LIMITED",
-        "symbol": "IDEA.NS",
-        "price": 10.66,
-        "currency": "INR"
-      },
-      {
-        "name": "SJVN LTD",
-        "symbol": "SJVN.NS",
-        "price": 62.25,
-        "currency": "INR"
-      }
-    ],
-    "top_international": [
-      {
-        "name": "Anthropic, PBC",
-        "symbol": "ANT",
-        "price": 148.5,
-        "currency": "USD"
-      },
-      {
-        "name": "NVIDIA Corporation",
-        "symbol": "NVDA",
-        "price": 141.44,
-        "currency": "USD"
-      },
-      {
-        "name": "Sandisk Corporation",
-        "symbol": "SNDK",
-        "price": 91.85,
-        "currency": "USD"
-      }
-    ],
-    "bitcoin_usd": 44840,
-    "ethereum_usd": 1451.56,
-    "gold_inr_10g": 107001.84
-  },
-  {
-    "date": "2026-12-22",
     "time": "08:56",
     "top_indian": [
       {
@@ -1407,6 +1360,53 @@
     ],
     "bitcoin_usd": 47101,
     "ethereum_usd": 1529.12,
+    "gold_inr_10g": 107744.37
+  },
+  {
+    "date": "2027-01-02",
+    "time": "15:52",
+    "top_indian": [
+      {
+        "name": "PC JEWELLER LTD",
+        "symbol": "PCJEWELLER.NS",
+        "price": 12.49,
+        "currency": "INR"
+      },
+      {
+        "name": "YES BANK LIMITED",
+        "symbol": "YESBANK.NS",
+        "price": 21.1,
+        "currency": "INR"
+      },
+      {
+        "name": "ORAVEL STAYS LIMITED",
+        "symbol": "PRISMOYO.NS",
+        "price": 16.9,
+        "currency": "INR"
+      }
+    ],
+    "top_international": [
+      {
+        "name": "NVIDIA Corporation",
+        "symbol": "NVDA",
+        "price": 134.85,
+        "currency": "USD"
+      },
+      {
+        "name": "Anthropic, PBC",
+        "symbol": "ANT",
+        "price": 144.7,
+        "currency": "USD"
+      },
+      {
+        "name": "Sandisk Corporation",
+        "symbol": "SNDK",
+        "price": 83.77,
+        "currency": "USD"
+      }
+    ],
+    "bitcoin_usd": 46791,
+    "ethereum_usd": 1511.72,
     "gold_inr_10g": 107744.37
   }
 ]

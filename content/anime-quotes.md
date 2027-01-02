@@ -4299,3 +4299,7 @@ It's now or never. Think, Writhe, Struggle and agonize. If not, what you are goi
 ## 2027-01-02 (07:37)
 > "A clever retreat? Throw that to the dogs! Once you've dived into the battlefield, you can only devote yourself to the fight, regardless of your opponent!"
 > — Kuroyukihime (Accel World)
+
+## 2027-01-02 (15:52)
+> "The fake is of far greater value. In its deliberate attempt to be real, it's more real than the real thing."
+> — Deishū Kaiki (Nisemonogatari)
