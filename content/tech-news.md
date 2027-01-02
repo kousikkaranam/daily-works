@@ -3502,3 +3502,6 @@
 
 ## 2027-01-01 (21:41)
 - [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
+
+## 2027-01-02 (07:37)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)

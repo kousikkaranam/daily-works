@@ -4295,3 +4295,7 @@ It's now or never. Think, Writhe, Struggle and agonize. If not, what you are goi
 ## 2027-01-01 (09:48)
 > "I hate memories. Because reality is better than memories. A reality where I exist and you're here right next to me."
 > — Motoharu Yano (We Were There)
+
+## 2027-01-02 (07:37)
+> "A clever retreat? Throw that to the dogs! Once you've dived into the battlefield, you can only devote yourself to the fight, regardless of your opponent!"
+> — Kuroyukihime (Accel World)
