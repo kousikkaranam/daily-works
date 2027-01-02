@@ -2867,3 +2867,6 @@ Getting a connection timed out exception in webservices
 
 ## 2027-01-01 (21:41)
 How do I parse command line arguments in Java?
+
+## 2027-01-02 (07:37)
+HBase : Failed to store data (org.apache.hadoop.hbase.client.RetriesExhaustedWithDetailsException)
